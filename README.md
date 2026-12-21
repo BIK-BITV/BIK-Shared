@@ -4,7 +4,7 @@
 
 Willkommen im Projektverzeichnis des [BIK BITV-Test](https://bitvtest.de/) für die [🞂 Prüfschritte](Prüfschritte/de/), die der **BIK BITV-Test (Web)** und der **BIK BITV-Test (App)** gemeinsam nutzen.
 
-Die zugrunde liegenden Kriterien richten sich nach der EU Norm 301 549 V4.1.1.
+Die zugrunde liegenden Kriterien richten sich nach der aktuell veröffentlichten [EU Norm 301 549 V4.1.1 (PDF)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf).
 
 ## Abgedeckte Prüfschritte
 
