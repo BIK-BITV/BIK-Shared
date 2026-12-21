@@ -1,0 +1,5 @@
+/.idea
+*.docx
+*.html
+!infodoc.html
+html/
