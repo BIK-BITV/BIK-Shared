@@ -1,0 +1,32 @@
+<img src="https://cdn.jsdelivr.net/gh/BIK-BITV/BIK-Web-Test/support/BIK-BITV-Test-Logo.svg" alt="Logo BIK BITV-Test" align="right"/>
+
+# BIK BITV-Test (Gemeinsame Prüfschritte)
+
+Willkommen im Projektverzeichnis des [BIK BITV-Test](https://bitvtest.de/) für die [🞂 Prüfschritte](Prüfschritte/de/), die der **BIK BITV-Test (Web)** und der **BIK BITV-Test (App)** gemeinsam nutzen.
+
+Die zugrunde liegenden Kriterien richten sich nach der EU Norm 301 549 V4.1.1.
+
+## Abgedeckte Prüfschritte
+
+Dieses Repository enthält die Prüfschritte, die für Webanwendungen und mobile Apps gleichermaßen gelten. Sie sollen neutral formuliert sein und sich allgemein auf den Prüfgegenstand beziehen. Prüfschritte nur für Web oder nur für Apps liegen in den beiden Test-Repositories.
+
+| Repository | Inhalt | Kapitel der EN 301 549 |
+|---|---|---|
+| [BIK-Web-Test](https://github.com/BIK-BITV/BIK-Web-Test) | Prüfschritte nur für Webanwendungen | 9 |
+| [BIK-App-Test](https://github.com/BIK-BITV/BIK-App-Test) | Prüfschritte nur für mobile Apps | 11 |
+| [BIK-Shared](https://github.com/BIK-BITV/BIK-Shared) | Gemeinsame Prüfschritte für Web und App | 5, 6, 7, 12 und 13 |
+
+## Mitwirkung
+
+Sie sind herzlich eingeladen, sich in die Pflege und Weiterentwicklung der Prüfschritte einzubringen.
+Es gelten die [🞂 Hinweise zur Mitwirkung](https://github.com/BIK-BITV/BIK-Web-Test/blob/main/CONTRIBUTING.md) des BIK BITV-Test (Web). Fehler und Vorschläge zu gemeinsamen Prüfschritten nimmt der [Issue Tracker](https://github.com/BIK-BITV/BIK-Shared/issues) dieses Repositories auf.
+
+## Nutzungsbedingungen
+
+Die BIK Prüfschritte bilden die Grundlage des BIK Prüfverfahrens. Ein BITV-Test nach dem BIK Prüfverfahren kann nur von [BIK Prüfstellen](https://ergebnis.bitvtest.de/bik-bitv-test-pruefverbund#c483) durch qualifizierte BIK Prüfende durchgeführt werden. Zentral wichtig hierfür sind die im Prüfverfahren festgelegten Abläufe, die durch ausgebildete und erfahrene BIK Qualitätssichernde begleitet werden. Eine Nutzung der BIK Prüfschritte außerhalb der in den BIK Prüfverfahren festgelegten Abläufe ohne BIK Qualitätssicherung ist kein BIK BITV-Test.
+
+Außerhalb des BIK Prüfverfahrens können die Prüfschritte im Rahmen der [BITV-Selbstbewertung](https://ergebnis.bitvtest.de/tests-und-beratung/selbst-testen/bitv-selbstbewertung) für interne Prüfungen genutzt werden. Die BITV-Selbstbewertung darf nicht für kommerzielle Testaufträge eingesetzt werden.
+
+### BIK Markenschutz
+
+BIK ist eine seit 2004 beim Deutschen Patent- und Markenamt eingetragene und geschützte Marke. Markenschutz besteht auch für die unter der Marke entwickelten und registrierten Dienstleistungen, etwa den BIK BITV-Test. Wir betrachten es als markenrechtlichen Verstoß, Dienstleistungen anzubieten, die identische oder ähnliche Bezeichnungen nutzen bzw. für Verbraucher*innen mit unseren BIK Dienstleistungen verwechslungsfähig sind.
