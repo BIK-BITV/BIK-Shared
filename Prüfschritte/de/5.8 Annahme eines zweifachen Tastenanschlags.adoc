@@ -49,7 +49,7 @@ erfolgt keine Eingabe, es greift die von Verzögerung 500 ms.  Eine erneute Eing
 
 === 3. Hinweis
 Es ist dem Prüfgegenstand nicht anzulasten und deshalb auch nicht negativ zu bewerten, 
-wenn es betriebssystemseitig Einstellungen für die Annahme eines zweifachen Tastenanschlags nicht gibt. 
+wenn es betriebssystemseitig keine Einstellungsmöglichkeit für die Annahme eines zweifachen Tastenanschlags gibt. 
 
 === 4. Bewertung
 ==== Erfüllt
