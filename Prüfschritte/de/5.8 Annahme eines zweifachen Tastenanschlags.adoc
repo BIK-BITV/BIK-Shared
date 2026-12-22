@@ -17,7 +17,7 @@ Menschen mit motorischen Einschränkungen haben manchmal das Problem, dass sie v
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist immer anwendbar, wenn das jeweilige Betriebssystem Einstellungsmöglichkeiten für eine verzögerte Annahme eines zweifachen Tastenanschlags bietet. Im Prüfschritt werden nicht die Einstellungsmöglichkeiten des Betriebssystems geprüft, denn hier geht es um den Prüfgegenstand. Geprüft wird lediglich, ob systemseitige Einstellungen, wenn vorhanden, im Prüfgegenstand übernommen werden.
+Der Prüfschritt ist immer anwendbar, wenn die Seite bzw. Ansicht Texteingaben ermöglicht und das jeweilige Betriebssystem Einstellungsmöglichkeiten für eine verzögerte Annahme eines zweifachen Tastenanschlags bietet. Im Prüfschritt werden nicht die Einstellungsmöglichkeiten des Betriebssystems geprüft, denn hier geht es um den Prüfgegenstand. Geprüft wird lediglich, ob systemseitige Einstellungen, wenn vorhanden, im Prüfgegenstand übernommen werden.
 
 === 2. Prüfung
 
