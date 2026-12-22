@@ -4,9 +4,11 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Webbasierte Dienstleistungen bzw. Services ermöglichen es Nutzenden, online Anträge stellen, persönliche Daten abrufen oder zu ändern, Bankgeschäfte zu tätigen oder Online-Bestellungen bzw. -Einkäufe durchzuführen (eCommerce). Wenn eine Dienstleistung Information über diese Dienstleistung in digitaler Form bereitstellt, wird hier für webbasierte Information zusammenfassend geprüft, ob sie die übrigen anwendbaren Anforderungen der EN 301 549 sämtlich erfüllt. 
+Dienstleistungen bzw. Services ermöglichen es Nutzenden zum Beispiel, Anträge stellen, persönliche Daten abrufen oder zu ändern, Bankgeschäfte zu tätigen oder Online-Bestellungen bzw. -Einkäufe durchzuführen (eCommerce).
 
-In diesem Prüfverfahren kann nur die Zugänglichkeit von webbasierter Information geprüft werden. Wird Information in anderer Form, etwa als Dokument (zum Beispiel als PDF oder Word) oder in Form von Software (z.B. als App) bereitgestellt, ist der Prüfschritt hier nicht anwendbar. Die Information müsste dann in einem anderen, passenden Prüfverfahren bewertet werden.
+Wenn der Prüfgegenstand (Webangebot oder App) ein Dienstleistung abbildet und Information über diese Dienstleistung in digitaler Form bereitstellt, wird zusammenfassend geprüft, ob diese Information die übrigen anwendbaren Anforderungen der EN 301 549 sämtlich erfüllt. 
+
+Im jeweiligen Prüfverfahren kann nur die Zugänglichkeit von Information geprüft werden, die in der gleichen Umgebung (Webangebot oder App) vorliegt. Wird Information in anderer Form, etwa als Dokument (zum Beispiel als PDF oder Word) bereitgestellt, ist der Prüfschritt hier nicht anwendbar. Wird eine App geprüft, ist web-basierte Information zum Produkt nicht prüfbar. Wird umgekehrt ein Webangebot geprüft, ist als App bereitgestellte Information  zum Produkt nicht prüfbar. Die Information müsste dann gegebenenfalls zusätzlich in einem anderen, passenden Prüfverfahren bewertet werden.
 
 Eine Erklärung zur Barrierefreiheit ist, wenn vorhanden, eine Information über die Dienstleistung bzw. den Service.
 
