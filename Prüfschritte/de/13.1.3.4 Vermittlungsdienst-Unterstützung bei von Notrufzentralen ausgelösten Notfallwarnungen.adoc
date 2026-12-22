@@ -4,25 +4,25 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in der Kommunikation unterstützt, soll der Vermittlungsdienst den Aufruf durch Notfallzentralen akzeptieren.
+Wenn der Prüfgegenstand (Webangebot oder App) die Einbeziehung von Vermittlungsdiensten in der Kommunikation unterstützt, soll der Vermittlungsdienst den Aufruf durch Notfallzentralen akzeptieren.
 
 == Warum wird das geprüft?
 
-Wenn Notfallzentralen Notfallwarnungen aussenden, sollen sie auch Menschen erreichen, die bei der Kommunikation auf Vermittlungsdienste angewiesen sind.
+Wenn Notfallzentralen Notfallwarnungen aussenden, sollen diese auch Menschen erreichen, die bei der Kommunikation auf Vermittlungsdienste angewiesen sind.
 
 == Wie wird das geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation bietet, Vermittlungsdienste in der Kommunikation unterstützt, und Primärnutzende berechtigt und in der Lage sind, an Notfallkommunikation teilzuhaben und zudem eine Notrufzentrale verfügbar ist.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation bietet, Vermittlungsdienste in der Kommunikation unterstützt, und Primärnutzende berechtigt und in der Lage sind, an Notfallkommunikation teilzuhaben, und zudem eine Notrufzentrale verfügbar ist.
 
 === 2. Prüfung
-. Eine Notrufkommunikationsitzung wird zwischen Kommunikations-Client 1 und der Notrufzentrale aufgebaut.
+. Eine Notrufkommunikationsitzung wird zwischen Client 1 und der Notrufzentrale aufgebaut.
 . Auf automatischem oder manuellem Weg wird ermittelt, dass ein Vermittlungsdienst für die Kommunikation erforderlich ist.
 . Der Mitarbeiter der Notrufzentrale ruft den Vermittlungsdienst über eine Mehrparteien-Brücke auf.
-. Prüfen, ob der angeforderte Vermittlungsdienst (das Webangebot) die Interaktion ermöglicht, indem
+. Prüfen, ob der angeforderte Vermittlungsdienst (bzw. der Prüfgegenstand) die Interaktion ermöglicht, indem
 er die Umwandlung der Kommunikationsmodalitäten gewährleistet.
-Prüfen, ob alle Teilnehmer an allen Kommunikationen zwischen den Teilnehmern teilnehmen können.
+Prüfen, ob alle Teilnehmer an aller Kommunikation zwischen den Teilnehmern teilnehmen können.
 
 == Quellen
 
