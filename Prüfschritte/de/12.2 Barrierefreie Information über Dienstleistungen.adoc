@@ -22,8 +22,10 @@ Solche Seiten helfen Menschen, die Dienstleistung zu verstehen und richtig zu nu
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, wenn Information über eine Dienstleistung angeboten wird. Dazu gehört auch die Erklärung zur Barrierefreiheit. 
-Information kann verschiedene Formen annehmen. Beispiele sind die technische Dokumentation von Einstellungen, Abläufen, und Funktionen einer Dienstleistung, wie eine Liste von Tastaturkurzbefehlen oder Hinweise zur Nutzung mit Hilfsmitteln. 
-Als Information gelten auch Seiten wie FAQs (Frequently Asked Questions), sofern sie sich auf die Dienstleistung und deren Nutzung beziehen.
+Information kann verschiedene Formen annehmen. Beispiele sind die technische Dokumentation von Einstellungen, Abläufen, und Funktionen einer Dienstleistung, wie eine Liste von Tastaturkurzbefehlen oder Hinweise zur Nutzung mit Hilfsmitteln.  Als Information gelten auch Seiten wie FAQs (Frequently Asked Questions), sofern sie sich auf die Dienstleistung und deren Nutzung beziehen.
+
+Die Barrierefreiheit von Information, die nicht im gleichen Format wie der Prüfgegenstand voliegt, kann nicht im Rahmen des jeweiligen Prüfverfahrens geprüft werden, 
+sie müsste in einem separaten Verfahren erfolgen.
 
 === 2. Prüfung
 
