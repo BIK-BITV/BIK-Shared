@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Dienstleistungen bzw. Services ermöglichen es Nutzenden zum Beispiel, Anträge stellen, persönliche Daten abrufen oder zu ändern, Bankgeschäfte zu tätigen oder Online-Bestellungen bzw. -Einkäufe durchzuführen (eCommerce).
+Digitale Dienstleistungen bzw. Services ermöglichen es Nutzenden zum Beispiel, Anträge stellen, persönliche Daten abrufen oder zu ändern, Bankgeschäfte zu tätigen oder Online-Bestellungen bzw. -Einkäufe durchzuführen (eCommerce).
 
 Wenn der Prüfgegenstand (Webangebot oder App) ein Dienstleistung abbildet und Information über diese Dienstleistung in digitaler Form bereitstellt, wird zusammenfassend geprüft, ob diese Information die übrigen anwendbaren Anforderungen der EN 301 549 sämtlich erfüllt. 
 
