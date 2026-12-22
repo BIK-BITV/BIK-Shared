@@ -4,6 +4,8 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
+Digitale Produkte ermöglichen es Nutzenden zum Beispiel, Dokumente, Grafiken, Filme oder Präsentationen zu erstellen, Wörter nachzuschlagen, oder Informationen einzusehen und zu ändern, wenn im Zuge der Nutzung nicht im eigentlichen Sinne ein Service bzw. eine Dienstleistung durch Dritte erbracht wird. Die Abgrenzung zu Dienstleistungen ist nicht immer einfach.
+
 Wenn der Prüfgegenstand (Webangebot oder App) ein Produkt ist und Information über das Produkt in digitaler Form bereitstellt, wird zusammenfassend geprüft, ob diese Information die übrigen anwendbaren Anforderungen der EN 301 549 sämtlich erfüllt. 
 
 Im jeweiligen Prüfverfahren kann nur die Zugänglichkeit von Information geprüft werden, die in der gleichen Umgebung (Webangebot oder App) vorliegt. Wird Information in anderer Form, etwa als Dokument (zum Beispiel als PDF oder Word) bereitgestellt, ist der Prüfschritt hier nicht anwendbar. Wird eine App geprüft, ist web-basierte Information zum Produkt nicht prüfbar. Wird umgekehrt ein Webangebot geprüft, ist als App bereitgestellte Information zum Produkt nicht prüfbar. Die in anderen Formaten bereitgestellte Information müsste dann gegebenenfalls zusätzlich in einem anderen, passenden Prüfverfahren bewertet werden.
