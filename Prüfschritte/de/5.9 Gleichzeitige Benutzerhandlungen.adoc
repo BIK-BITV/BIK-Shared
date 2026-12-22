@@ -29,9 +29,9 @@ Menschen mit motorischen Einschränkungen haben oft Probleme, mehrere Aktionen z
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist immer anwendbar. Bezüglich Tastasturbedienung wir dieser Prüfschritt nicht geprüft, da Einstellungsmöglichkeiten für Einfingerbedienung Aufgabe des Betriebssystems sind und nicht auf der Ebene des Prüfgegenstands implementiert werden sollten.
+Der Prüfschritt ist immer anwendbar. Bezüglich Tastaturbedienung wird dieser Prüfschritt nicht geprüft, da Einstellungsmöglichkeiten für Einfingerbedienung Aufgabe des Betriebssystems sind und nicht auf der Ebene des Prüfgegenstands implementiert werden sollten.
 
-Komplexe Aktionen, die vom Betriebssystem oder einer Hilfsmittelfunktionen definiert sind (etwa der VoiceOver-Rotor, der über eine gegenläufige Drehbewegung mit zwei Fingern aufgerufen wird) fallen nicht unter diesen Prüfschritt.
+Komplexe Aktionen, die vom Betriebssystem oder einer Hilfsmittelfunktion definiert sind (etwa der VoiceOver-Rotor, der über eine Drehbewegung mit zwei Fingern aufgerufen wird) fallen nicht unter diesen Prüfschritt.
 
 
 === 2. Prüfung
@@ -48,6 +48,7 @@ Ggf. sind bei Touchbedienung außer dem gleichzeitigen Drücken von Gerätetaste
 ==== Erfüllt
 
 * Bei Touchbedienung sind alle Funktionen des Prüfgegenstands über einfache Zeigeraktionen aktivierbar.
+* Bei der Mausbedienung sind alle Funktionen ohne simultane Aktivitäten (wie das Halten von Tasten auf der Tastatur) aktivierbar
 
 == Quellen
 
