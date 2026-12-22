@@ -8,7 +8,7 @@ Digitale Produkte ermöglichen es Nutzenden zum Beispiel, Dokumente, Grafiken, F
 
 Wenn der Prüfgegenstand (Webangebot oder App) ein Produkt ist und Information über das Produkt in digitaler Form bereitstellt, wird zusammenfassend geprüft, ob diese Information die übrigen anwendbaren Anforderungen der EN 301 549 sämtlich erfüllt. 
 
-Im jeweiligen Prüfverfahren kann nur die Zugänglichkeit von Information geprüft werden, die in der gleichen Umgebung (Webangebot oder App) vorliegt. Wird Information in anderer Form, etwa als Dokument (zum Beispiel als PDF oder Word) bereitgestellt, ist der Prüfschritt hier nicht anwendbar. Wird eine App geprüft, ist web-basierte Information zum Produkt nicht prüfbar. Wird umgekehrt ein Webangebot geprüft, ist als App bereitgestellte Information zum Produkt nicht prüfbar. Die in anderen Formaten bereitgestellte Information müsste dann gegebenenfalls zusätzlich in einem anderen, passenden Prüfverfahren bewertet werden.
+Im jeweiligen Prüfverfahren kann nur die Zugänglichkeit von Information geprüft werden, die in der gleichen Umgebung (Webangebot oder App) wie der Rest des Prüfgegenstands vorliegt. Wird Information in anderer Form, etwa als Dokument (zum Beispiel als PDF oder Word) bereitgestellt, ist der Prüfschritt hier nicht anwendbar. Wird eine App geprüft, ist web-basierte Information zum Produkt nicht prüfbar. Wird umgekehrt ein Webangebot geprüft, ist als App bereitgestellte Information zum Produkt nicht prüfbar. Die in anderen Formaten bereitgestellte Information müsste dann gegebenenfalls zusätzlich in einem anderen, passenden Prüfverfahren bewertet werden.
 
 Eine Erklärung zur Barrierefreiheit ist, wenn vorhanden, eine Information über das Produkt.
 
