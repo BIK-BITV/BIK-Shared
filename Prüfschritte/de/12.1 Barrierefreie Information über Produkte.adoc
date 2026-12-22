@@ -14,18 +14,18 @@ Eine Erklärung zur Barrierefreiheit ist, wenn vorhanden, eine Information über
 
 == Warum wird das geprüft?
 
-Die Information über ein Produkt (technische Dokumentation) ist oft ein wichtiger Bestandteil eines Webangebots. 
-Solche Seiten helfen Menschen, ein Produkt zu verstehen und richtig zu nutzen. Deshalb soll die Information voll barrierefrei sein. Für Menschen mit Behinderungen ist es besonders wichtig, zu erfahren, was für Einstellungen oder Anpassungen für Hilfsmittel-Nutzende ein Produkt bietet, wo gegebenenfalls Mängel der Barrierefreiheit bestehen  und wie (noch) nicht barrierefreie Inhalte auf anderem Wege angefordert werden können.
+Die Information über ein Produkt (technische Dokumentation) ist oft ein wichtiger Bestandteil eines digitalen Produkts. 
+Solche Seiten helfen Menschen, das Produkt zu verstehen und richtig zu nutzen. Deshalb soll die Information voll barrierefrei sein. Für Menschen mit Behinderungen ist es besonders wichtig, zu erfahren, was für Einstellungen oder Anpassungen für Hilfsmittel-Nutzende ein Produkt bietet, wo gegebenenfalls Mängel der Barrierefreiheit bestehen  und wie (noch) nicht barrierefreie Inhalte auf anderem Wege angefordert werden können.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn webbasierte Information über ein Produkt angeboten wird. Dazu gehört auch die Erklärung zur Barrierefreiheit. 
+Der Prüfschritt ist anwendbar, wenn Information über ein Produkt angeboten wird. Dazu gehört auch die Erklärung zur Barrierefreiheit. 
 Die Information über das Produkt kann verschiedene Formen annehmen. Beispiele wären die technische Dokumentation von Einstellungen, Abläufen, und Funktionen einer Webanwendung, wie eine Liste von Tastaturkurzbefehlen oder Hinweise zur Nutzung mit Hilfsmitteln. 
 Als Information gelten auch Seiten wie FAQs (Frequently Asked Questions), sofern sie sich auf das Produkt und dessen Nutzung beziehen.
 
-Die Barrierefreiheit von nicht-web-basierter Information (etwa in Form von PDFs oder Apps) kann nicht im Rahmen dieses webbasierten Prüfverfahrens geprüft werden, 
+Die Barrierefreiheit von Information, die nicht im gleichen Format wie der Prüfgegenstand voliegt, kann nicht im Rahmen des jeweiligen Prüfverfahrens geprüft werden, 
 sie müsste in einem separaten Verfahren erfolgen.
 
 === 2. Prüfung
