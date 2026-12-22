@@ -3,7 +3,7 @@ include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzenden von ihren Kommunikationssystemen zugewiesen wurden.
+Wenn der Prüfgegenstand (Webangebot oder App) die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzenden von ihren Kommunikationssystemen zugewiesen wurden.
 
 == Warum wird das geprüft?
 
@@ -12,7 +12,7 @@ Nutzende, die auf Vermittlungsdienste angewiesen sind, müssen über ihre Zielad
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
 1. Vermittlungsdienst aktivieren
