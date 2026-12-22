@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn Informations-und Kommunikationstechnologie (IKT) – hier: ein Webangebot – im Webangebot selbst oder auf einer offiziellen Seite des Anbieters Dokumentation bereitstellt, 
+Wenn der Prüfgegenstand (webangebot oder App) direkt oder auf einer offiziellen Web-Seite des Anbieters Dokumentation zu dessen Nutzung oder Kompatibilität bereitstellt, 
 dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw. Einstellungen auflisten, deren Nutzung erklären, und auf Support-Möglichkeiten verweisen.
 
 Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
@@ -20,19 +20,19 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 
 == Warum wird das geprüft?
 
-Wenn Angebote technische Dokumentation bereithalten und bestimmte Barrierefreiheitsfunktionen bieten, sollten diese gut dokumentiert sein, 
+Wenn fpr den Prüfgegenstand technische Dokumentation zur Nutzung oder Kompatibilität vorhanden ist, soll diese auch angebotene Barrierefreiheitsfunktionen einschließen, 
 denn viele Nutzende werden ohne ausdrückliche Hinweise diese Funktionen nicht erkennen oder nutzen können.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Dieser Prüfschritt ist anwendbar, wenn ein Webangebot technische Dokumentation des Webangebots bietet, ggf. auch über einen Link auf eine offizielle (also vom Anbieter selbst verantwortete) Seite.
-Die Dokumentation technischer Aspekte durch Dritte (also nicht durch den Anbieter selbst) gilt nicht als techische Dokumentation des Webangebots im Sinne dieses Prüfschritts.
+Dieser Prüfschritt ist anwendbar, wenn der Prüfgegenstand Dokumentation zur Nutzung bzw. Kompatibilität bietet (technische Dokumentation), ggf. auch über einen Link auf eine offizielle (also eine vom Anbieter selbst verantwortete) Seite.
+Die Dokumentation technischer Aspekte durch Dritte (also nicht durch den Anbieter selbst) gilt nicht als techische Dokumentation des Prüfgegenstands im Sinne dieses Prüfschritts.
 
-Die Erklärung zur Barrierefreiheit gilt als Teil der technischen Dokumentation des Angebots.
+Die Erklärung zur Barrierefreiheit gilt, wo vorhanden, als Teil der Dokumentation des Prüfgegenstands.
 
-Inhalte, die nicht die Nutzung des Webangebots selbst betreffen, gelten hierbei nicht als technische Dokumentation. 
+Inhalte, die nicht die Nutzung des Prüfgegenstands selbst betreffen, gelten hierbei nicht als Dokumentation im Sinne dieses Prüfschritts. 
 
 
 === 2. Prüfung
