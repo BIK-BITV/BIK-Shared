@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien 
+Wenn der Prüfgegenstand ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien 
 die Verfügbarkeit von jeweils vorhandenen Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung 
 in der Information über die Medien (Vorschau oder Übersichtsliste) angezeigt werden, ohne dass die Medien selbst aktiviert werden müssen (also ohne dass z. B. ein Video erst abgespielt werden muss). Streaming-Portale öffentlicher oder privater Anbieter gelten als elektronische Programmführer.
 
@@ -28,16 +28,16 @@ Dies ist zum Beispiel häufiger bei Nachrichtensendungen der Fall. Prüfen, ob v
 
 === 3. Hinweise
 
-Die Anzeige der Barrierefreiheits-Funktionen schon in der Listenansicht bzw. Übersicht verfügbarer Medien ist für die schnellere Auswahl geeignteter Medien empfehlenswert, wird aber nicht ausdrücklich normativ verlangt.
+Die Anzeige der Barrierefreiheits-Funktionen schon in der Listenansicht bzw. Übersicht verfügbarer Medien ist für die schnellere Auswahl geeigneter Medien empfehlenswert, wird aber nicht ausdrücklich normativ verlangt.
 
 === 4. Bewertung
 ==== Erfüllt
 
-* Die Information über verfügbare Barrierefreiheits-Funktionen wie Unteertitel, Audiodeskription oder Gebärdensprache wird in der Darstellung der Medien angezeigt, ohne dass das Medium erst aktiviert (abgespielt) werden muss.
+* Die Information über verfügbare Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription oder Gebärdensprache wird in der Darstellung der Medien angezeigt, ohne dass das Medium erst aktiviert (abgespielt) werden muss.
 
 ==== Nicht erfüllt
 
-* Das Vorhandensein von Barrierefreiheits-Funktionen wie Unteertitel, Audiodeskription oder Gebärdensprache wird erst beim Aktivieren des Mediums ermittelbar, z.B. in den verfügbaren Optionen inden Einstellungen des jeweiligen Players.
+* Das Vorhandensein von Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription oder Gebärdensprache wird erst beim Aktivieren des Mediums ermittelbar, z.B. in den verfügbaren Optionen in den Einstellungen des jeweiligen Players.
 
 
 == Quellen?
