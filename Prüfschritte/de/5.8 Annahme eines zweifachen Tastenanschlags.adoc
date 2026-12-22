@@ -23,30 +23,27 @@ Der Prüfschritt ist immer anwendbar, wenn das jeweilige Betriebssystem Einstell
 
 ==== 2.1 Windows
 . Einstellungen > Barrierefreiheit > Tastatur > Filtertasten > Ignorieren nicht beabsichtigter Tastenanschläge (Unanschlagtasten): Wert auf 1.0 Sek stellen
-. Prüfen, ob im Prüfgegenstand der erneute Anschlag der Taste erst nach dem eingestellten Wert angenommen wird
+. Ein Textfeld fokussieren, eine beliebige Buchstaben-Taste mehrfach betätigen
+. Prüfen, ob der wiederholte Anschlag der Taste erst nach dem eingestellten Wert angenommen wird
 
 ==== 2.2 MacOs
 . Einstellungen > Bedienungshilfen > Tastatur > Tastenverzögerung: (i) Icon aktivieren und dan Wert im Schieberegler auf höchsten Wert stellen
-. Prüfen, ob im Prüfgegenstand der erneute Anschlag der Taste erst nach einer Verzögerung um den eingestellten Wert angenommen wird
+. Ein Textfeld fokussieren, eine beliebige Buchstaben-Taste mehrfach betätigen
+. Prüfen, der wiederholte Anschlag der Taste erst nach einer Verzögerung um den eingestellten Wert angenommen wird
 
 ==== 2.3 iOS
 . Über die Einstellung Bedienungshilfen > Tastaturen > Tastenverzögerung 
 die Funktion aktivieren und den Wert von 2 Sekunden einstellen.
 . In der App-Ansicht ein Textfeld fokussieren.
-. Eine Buchstaben-Taste drücken und prüfen, 
-ob die Eingabe um den eingestellten Wert verzögert ist 
-(d.h., die Taste muss 2 Sekunden gedrückt werden, 
-damit der entsprechende Buchstabe erscheint).
+. Eine Buchstaben-Taste drücken und prüfen, ob die Eingabe um den eingestellten Wert verzögert ist 
+(d.h., die Taste muss 2 Sekunden gedrückt werden, damit der entsprechende Buchstabe erscheint).
 
 ==== 2.4 Android
 . Über die Einstellung Bedienungshilfen > Bouncetasten die Funktion aktivieren (die Einstellung wird nur angezeigt, wenn eine externe Tastatur angeschlossen oder gekoppelt ist)
 . In der App-Ansicht ein Textfeld fokussieren
 . Ein Wort mit unterschiedlichen Buchstaben eingeben. 
-Die Buchstaben sollten sofort erscheinen. 
-Wird der gleiche Buchstabe nach 0,5 Sekunden wiederholt, 
-erfolgt keine Eingabe, es greift die von Verzögerung 500 ms. 
-Eine erneute Eingabe des gleichen Buchstabens 
-erfolgt erst nach Ablauf der Verzögerung.
+Die Buchstaben sollten sofort erscheinen. Wird der gleiche Buchstabe nach 0,5 Sekunden wiederholt, 
+erfolgt keine Eingabe, es greift die von Verzögerung 500 ms.  Eine erneute Eingabe des gleichen Buchstabens erfolgt erst nach Ablauf der Verzögerung.
 
 === 3. Hinweis
 Es ist dem Prüfgegenstand nicht anzulasten und deshalb auch nicht negativ zu bewerten, 
