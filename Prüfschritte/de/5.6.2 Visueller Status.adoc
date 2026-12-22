@@ -17,7 +17,7 @@ Wenn es auf dem Ausgabegerät oder einer speziellen Hardware, die zusammen mit d
 
 Die Intention dieser Anforderung ist ebenso wie bei Prüfschritt 5.6.1 die Einbeziehung von physischen Schaltern an Geräten, welche Zustände der Ausgabe (etwa Lautstärke) oder Eingabe (etwa Großbuchstaben) mittels Umschalter oder dreiwertigem Schalter feststellen. Dazu gehören etwa Großbuchstaben-Feststelltaste oder dreiwertige Lautstärke-Taste. 
 
-Virtualisierte Schalter innerhalb des Prüfgegenstand sind nicht von diesem Prüfschritt erfasst. Für diese ist der Prüfschritt 11.4.1.2 Name, Rolle, Wert zuständig.
+Virtualisierte Schalter innerhalb des Prüfgegenstands sind nicht von diesem Prüfschritt erfasst. Für diese ist der Prüfschritt 11.4.1.2 Name, Rolle, Wert zuständig.
 
 == Warum wird das geprüft?
 
