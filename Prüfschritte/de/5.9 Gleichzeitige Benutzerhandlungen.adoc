@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Für die Nutzung von Webangeboten oder Apps soll es einen Modus der Bedienung geben, der keine simultanen Aktivitäten bzw. gleichzeitige Eingaben von Nutzenden erfordert. Die Einfingerbedienung wird üblicherweise über Einstellungen des Betriebssystems festgelegt, auf die Entwickler keinen Einfluss haben, bzw. keinen Einfluss nehmen sollten. Für Toucheingaben wird ein Teil der Anforderung in Prüfschritt 11.2.5.1 geprüft.
+Für die Nutzung von Webangeboten oder Apps soll es einen Modus der Bedienung geben, der keine simultanen Aktivitäten bzw. gleichzeitige Eingaben von Nutzenden erfordert. Die Einfingerbedienung über die Tastatur wird üblicherweise über Einstellungen des Betriebssystems festgelegt, auf die Entwickler keinen Einfluss haben, bzw. keinen Einfluss nehmen sollten. Für Toucheingaben wird ein Teil der Anforderung in Prüfschritt 11.2.5.1 geprüft.
 
 Beispiele für simultane Aktionen:
 
