@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der Primärnutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
+Wenn der Prüfgegenstand (Webangebot oder App) die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der Primärnutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
 
 == Warum wird das geprüft?
 
@@ -14,7 +14,7 @@ Sekundäre Nutzende sollen die Anrufer-ID von Primärnutzenden von Vermittlungsd
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
 
