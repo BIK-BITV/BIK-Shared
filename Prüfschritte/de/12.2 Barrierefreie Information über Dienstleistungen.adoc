@@ -33,35 +33,32 @@ Je nach den gegebenen Voraussetzungen (siehe "3. Hinweise")
 müssen Seiten mit Information nicht Teil der Seitenauswahl sein. 
 Die Prüfung erfolgt dann wie unter 2.2 beschrieben.
 
-==== 2.1 Prüfung von Seiten mit Information, die Teil der Seitenauswahl sind
+==== 2.1 Prüfung von Seiten mit Information, die Teil der Seiten- bzw. Ansichtenauswahl sind
 . Prüfen, ob sämtliche anwendbaren Prüfschritte des Verfahrens 
 mit "konform" bewertet worden sind.
 . Ist dies der Fall, ist auch dieser Prüfschritt konform.
 
-==== 2.2 Prüfung von Seiten mit Information, die nicht Teil der Seitenauswahl sind
-. Ist die Seite mit Information nicht Teil der Seitenauswahl 
+==== 2.2 Prüfung von Seiten mit Information, die nicht Teil der Seiten- bzw. Ansichtenauswahl sind
+. Ist die Seite mit Information nicht Teil der Teil der Seiten- bzw. Ansichtenauswahl 
 (siehe Erläuterungen unter "3. Hinweise"), prüfen, 
-ob für die seitenübergreifenden Bereiche (z.B. Kopf- und Fußbereich) 
+ob für die übergreifenden Bereiche (z.B. Kopf- und Fußbereich) 
 sämtliche anwendbaren Prüfschritte des Verfahrens mit konform bewertet wurden.
-. Für den Inhaltsbereich der Seite prüfen, 
+. Für den Inhaltsbereich prüfen, 
 ob sämtliche anwendbaren Prüfschritte des Verfahrens 
 mit konform bewertet wurden 
 (in der Regel handelt es sich bei sehr einfachen Seiten 
 um die Prüfung der Struktur und gegebenenfalls die Tastaturbedienbarkeit).
 
 === 3. Hinweise
-* Ob ein Webangebot eher als Produkt oder als Dienstleistung einzuschätzen ist, ist nicht immer leicht zu entscheiden. Für beide gilt jedenfalls, dass Information zum Produkt bzw. zur Dienstleistung vollständig  barrierefrei sein soll (Vergleiche Prüfschritt 12.1).
-* Seiten mit Information müssen nicht zwingend Teil der Seitenauswahl sein, 
+* Ob der Prüfgegenstand eher als Produkt oder als Dienstleistung einzuschätzen ist, ist nicht immer leicht zu entscheiden. Für beide gilt jedenfalls, dass Information zum Produkt bzw. zur Dienstleistung vollständig  barrierefrei sein soll (Vergleiche Prüfschritt 12.1).
+* Seiten mit Information müssen nicht zwingend Teil der Seiten- bzw. Ansichtenauswahl sein, 
 wenn Folgendes gegeben ist:
-** Der Seitentyp ist bereits in der Seitenauswahl abgedeckt.
-** Seitenübergreifende Bereiche (Kopf- und Fußbereich) 
-sind mit den anderen Seiten der Seitenauswahl identisch und bereits geprüft worden.
+** Der Seiten- bzw. Ansichtentyp ist bereits abgedeckt.
+** Übergreifende Bereiche (Kopf- und Fußbereich) sind mit den anderen Seiten bzw. Ansichten der Auswahl identisch und bereits geprüft worden.
 ** Der Inhaltsbereich ist sehr einfach 
 (es handelt sich beispielsweise nur um strukturierten Text und Links).
-* Ist die Dokumentation komplexer oder als weiterer Seitentyp einzustufen, 
-sollte sie mit in die Seitenauswahl aufgenommen werden. 
-Wenn eine weitere web-basierte Dokumentation zum Web-Angebot vorhanden ist, 
-soll auch diese in die Seitenauswahl bzw. Prüfung einbezogen werden.
+* Ist die Dokumentation komplexer oder als weiterer Seiten- bzw. Ansichtentyp einzustufen, 
+sollte sie mit in die Auswahl aufgenommen werden. 
 * Der Prüfschritt schließt nicht die Möglichkeit aus, 
 alternative Formate anzubieten, 
 die die Bedürfnisse einer bestimmten Nutzergruppe erfüllen 
@@ -72,11 +69,11 @@ für Personen mit eingeschränkter Kognition, Sprache und Lernfähigkeit).
 === 4. Bewertung
 ==== Erfüllt
 
-* Seiten mit Information zur Dienstleistung erfüllen alle anwendbaren Anforderungen der EN 301 549.
+* Seiten bzw. Ansichten mit Information zur Dienstleistung erfüllen alle anwendbaren Anforderungen der EN 301 549.
 
 ==== Nicht erfüllt
 
-* Eine oder mehrere anwendbare Anforderungen der EN 301 549 sind auf Seiten mit Information zur Dienstleistung nicht erfüllt.
+* Eine oder mehrere anwendbare Anforderungen der EN 301 549 sind nicht erfüllt.
 
 == Quellen
 * Zurzeit keine Quellen. 
