@@ -24,7 +24,7 @@ ist der Prüfschritt nicht anwendbar.
 
 === 2. Prüfung
 
-. Webangebot öffnen.
+. Prüfgegenstand öffnen.
 . Video mit zuschaltbaren Untertiteln abspielen
 . Prüfen, ob es Einstellungsmöglichkeiten für die Darstellung der Untertitel gibt, 
 etwa, um Schriftgröße, Schriftart (Font), Vorder- und Hintergrundfarbe, 
