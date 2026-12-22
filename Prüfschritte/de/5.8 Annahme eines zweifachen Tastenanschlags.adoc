@@ -36,7 +36,7 @@ Der Prüfschritt ist immer anwendbar, wenn das jeweilige Betriebssystem Einstell
 ==== 2.3 iOS
 . Über die Einstellung Bedienungshilfen > Tastaturen > Tastenverzögerung 
 die Funktion aktivieren und den Wert von 2 Sekunden einstellen.
-. In der App-Ansicht ein Textfeld fokussieren.
+. Ein Textfeld fokussieren.
 . Eine beliebige Buchstaben-Taste drücken und prüfen, ob die Eingabe um den eingestellten Wert verzögert ist 
 (d.h., die Taste muss 2 Sekunden gedrückt werden, damit der entsprechende Buchstabe erscheint).
 
