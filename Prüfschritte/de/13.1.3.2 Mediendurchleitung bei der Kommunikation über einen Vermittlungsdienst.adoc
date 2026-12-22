@@ -4,10 +4,11 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Aufruffunktionen die Durchleitung von Medien ermöglichen, die nicht im Umwandlungresulat verwendet werden, aber von den Kommunikations-Clients der primären und sekundären Nutzer aktiviert werden.
+Wenn der Prüfgegenstand (Webangebot oder App) die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Aufruffunktionen die Durchleitung von Medien ermöglichen, die nicht im Umwandlungsresulat verwendet werden, aber von den Kommunikations-Clients der primären und sekundären Nutzer aktiviert werden.
+
 Beispiele: 
 
-* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache von Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston von Primärnutzenden zu hören.
+* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache von Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, gleichzeitig den Ausgangston von Primärnutzenden zu hören.
 * Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Andere Teilnehmende haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe der Primärnutzenden zu sehen.
 * Ein Gebärdensprachdolmetscher gibt die Gebärdensprachäußerungen von gehörlosen Nutzenden als gesprochene Sprache wieder. Andere Teilnehmende haben die Möglichkeit, zeitgleich das Videobild gebärdender Teilnehmender zu sehen.
 * Ein Gebärdensprachdolmetscher setzt die gesprochenen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich das Videobild der jeweiligen Teilnehmenden zu sehen.
@@ -18,7 +19,7 @@ Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem R
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
 . Zwischen Client 1 und Client 2 wird eine Kommunikation mit Vermittlungsdienst etabliert.
