@@ -29,7 +29,7 @@ Der Prüfschritt ist immer anwendbar, wenn das jeweilige Betriebssystem Einstell
 . Einstellungen > Bedienungshilfen > Tastatur > Tastenverzögerung: (i) Icon aktivieren und dan Wert im Schieberegler auf höchsten Wert stellen
 . Prüfen, ob im Prüfgegenstand der erneute Anschlag der Taste erst nach einer Verzögerung um den eingestellten Wert angenommen wird
 
-==== iOS
+==== 2.3 iOS
 . Über die Einstellung Bedienungshilfen > Tastaturen > Tastenverzögerung 
 die Funktion aktivieren und den Wert von 2 Sekunden einstellen.
 . In der App-Ansicht ein Textfeld fokussieren.
@@ -38,7 +38,7 @@ ob die Eingabe um den eingestellten Wert verzögert ist
 (d.h., die Taste muss 2 Sekunden gedrückt werden, 
 damit der entsprechende Buchstabe erscheint).
 
-==== Android
+==== 2.4 Android
 . Über die Einstellung Bedienungshilfen > Bouncetasten die Funktion aktivieren (die Einstellung wird nur angezeigt, wenn eine externe Tastatur angeschlossen oder gekoppelt ist)
 . In der App-Ansicht ein Textfeld fokussieren
 . Ein Wort mit unterschiedlichen Buchstaben eingeben. 
