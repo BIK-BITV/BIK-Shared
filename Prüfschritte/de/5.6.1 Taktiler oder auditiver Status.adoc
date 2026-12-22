@@ -11,6 +11,7 @@ Beispiele wären:
 * An/Aus Schalter an einem Kartenlesegerät oder Hand-Scanner
 * Umschalter für Ton an / Ton aus (Stummschalten) an zusätzlicher Hardware
 * Voreinstellungs-Schalter für drei verschiedene Lautstärke-Stufen für die aktustische Ausgabe an zusätzlicher Hardware
+* Physische Tasten am Ausgabegrät selbst, z.B. die Stummschalt-Taste an einem Spartphone
 
 == Warum wird das geprüft?
 
