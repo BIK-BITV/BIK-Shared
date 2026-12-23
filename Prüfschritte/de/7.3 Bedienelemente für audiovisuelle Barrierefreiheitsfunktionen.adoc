@@ -11,9 +11,9 @@ Im Videoplayer soll die Aktivierung oder Deaktivierung von Barrierefreiheitsfunk
 Videoplayer bieten den Menschen eine Vielzahl von Interaktionsmöglichkeiten. 
 Am wichtigsten sind dabei die Bedienelemente zur Wiedergabekontrolle. 
 Sie sind daher prominent auf der obersten Interaktionsebene des Players positioniert. 
-Bedienelemente für audiovisuelle Barrierefreiheitsfunktionen wie Untertitel, Audiodeskription oder gesprochene Untertitel
-sind für Menschen, die diese Funktion benötigen, ebenfalls wichtige Steuerelemente. 
-Sie sollen leicht gefunden werden und möglichst direkt durch eine einfache Nutzeraktion aktivierbar oder deaktivierbar sein.
+Audiovisuelle Barrierefreiheitsfunktionen wie Untertitel, Audiodeskription oder gesprochene Untertitel
+sind für Menschen, die diese Funktion benötigen, ebenfalls wichtig. 
+Bedienelemente dafür sollen leicht gefunden werden und möglichst direkt durch eine einfache Nutzeraktion aktivierbar oder deaktivierbar sein.
 
 == Wie wird geprüft?
 
