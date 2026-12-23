@@ -27,7 +27,7 @@ Der Pr체fschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player �
 
 === 2. Pr체fung
 
-. Das Video mit dem auf der Website eingebundenen Player abspielen. 
+. Das Video mit dem im Pr체fgegenstand eingebundenen Player abspielen. 
 . Wenn audiovisuelle Barrierefreiheitsfunktionen vorhanden sind, pr체fen, ob sie auf der gleichen Interaktionsebene befinden wie die Lautst채rkeregelung. Das bedeutet konkret:
 
 ** Wenn die Lautst채rke sich direkt regeln l채sst, also ohne erst den Regler durch Aktivierung eines Lautsprecher-Icons aufzurufen, m체ssen Elemente zur Aktivierung von Barrierefreiheitsfunktionen ebenfalls auf dieser Ebene positioniert und direkt aktivierbar sein.
