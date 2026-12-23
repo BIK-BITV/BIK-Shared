@@ -46,6 +46,10 @@ Mangelnde Synchronität liegt in diesem Fall nicht am Player, der Prüfschritt i
 entweder der Player fehlerhaft  oder es liegt an einer fehlerhaften Umsetzung der Audiodeskription. 
 Die Ursache kann derzeit nur vom Web-Autor geprüft werden.
 
+==== 2.2 Apps
+. Ggf. über den Kontakt zum Anbieter bzw. zu dessen Entwicklern ermitteln, ob die Version mit Audiodeskription durch eine zusätzliche Tonspur des Videos umgesetzt wird.
+. Ist das nicht möglich, prüfen, ob es in der App andere Videos mit zuschaltbarer Audiodekription gibt, die synchron sind. Ist das der Fall, ist mangelnde Synchronität Höchstwahrscheinlichkeit nicht ein Problem des Players, sondern eines der abgespielten Inhalte.
+
 === 3. Hinweise
 
 * Der Prüfschritt bezieht sich auf Audiodeskription, die als alternative Audio-Datei bereitgestellt wird. Dies kann ggf. über die Auswahl einer alternativen Tonspur im Player geschehen, bei Webangeboten z. B. über das ``AudioTrack.enabled`` Attribut. Die Unterstützung der ``AudioTrack``-API ist bislang noch nicht breit - vergl. https://caniuse.com/?search=AudioTrack[Can-I-use support table für AudioTrack]. Die gängigere Alternative wäre deshalb die Bereitstellung eines alternativen Videos mit einer Default-Tonspur, die Audiodeskription enthält. Falls Audiodeskription über eingebettete alternative Audiotracks umgesetzt ist, ist dies ggf. im Safari-Browser ermittelbar, der die https://developer.mozilla.org/en-US/docs/Web/API/AudioTrack[AudioTrack-API] bereits unterstützt.
