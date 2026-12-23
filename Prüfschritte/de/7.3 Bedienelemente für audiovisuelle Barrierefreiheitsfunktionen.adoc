@@ -23,7 +23,7 @@ Der Prüfschritt ist anwendbar,
 wenn auf der Webseite ein Videoplayer mit Entwickler-definierten Bedienelementen eingebunden ist, 
 der Video-Inhalte mit zugehörigen Audioinhalten abspielt, 
 und wenn zuschaltbare Untertitel, Audiodeskription oder gesprochene Untertitel angeboten werden.
-Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player über das ``video``-Element die Standard-Bedienelemente vom Browser bereitgestellt werden und somit vom Entwickler nicht zu beeinflussen sind.
+Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player über das ``video``-Element dessen Standard-Bedienelemente vom Browser bereitgestellt werden und somit vom Entwickler nicht zu beeinflussen sind.
 
 === 2. Prüfung
 
