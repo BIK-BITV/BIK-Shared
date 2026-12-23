@@ -9,8 +9,8 @@ Webangebote oder Apps können manchmal zusammen mit spezieller zusätzlicher Har
 Beispiele wären:
 
 * An/Aus Schalter an einem Kartenlesegerät oder Hand-Scanner
-* Umschalter für Ton an / Ton aus (Stummschalten) an zusätzlicher Hardware
-* Voreinstellungs-Schalter für drei verschiedene Lautstärke-Stufen für die aktustische Ausgabe an zusätzlicher Hardware
+* Umschalter für Ton an / Ton aus (Stummschalten)  am Ausgabegerät oder an zusätzlicher Hardware
+* Voreinstellungs-Schalter für drei verschiedene Lautstärke-Stufen für die aktustische Ausgabe zusätzlicher Hardware
 
 == Warum wird das geprüft?
 
