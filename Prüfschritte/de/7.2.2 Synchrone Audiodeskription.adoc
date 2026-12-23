@@ -45,7 +45,9 @@ Die Ursache kann derzeit nur vom Web-Autor geprüft werden.
 
 === 3. Hinweise
 
-Wenn zugeschaltete Audiodeskription nicht synchron läuft 
+* Der Prüfschritt bezieht sich auf Audiodeskription, die als alternative Audio-Datei bereitgestellt wird. Dies kann ggf. über die Auswahl einer alternativen Tonspur im Player geschehen, bei Webangeboten z. B. über das ``AudioTrack.enabled`` Attribut. Die Unterstützung der ``AudioTrack``-API ist bislang noch nicht breit - vergl. https://caniuse.com/?search=AudioTrack[Can-I-use support table für AudioTrack]. Die gängigere Alternative wäre deshalb die Bereitstellung eines alternativen Videos mit einer Default-Tonspur, die Audiodeskription enthält. Falls Audiodeskription über eingebettete alternative Audiotracks umgesetzt ist, ist dies ggf. im Safari-Browser ermittelbar, der die https://developer.mozilla.org/en-US/docs/Web/API/AudioTrack[AudioTrack-API] bereits unterstützt.
+
+* Wenn zugeschaltete Audiodeskription nicht synchron läuft 
 und im Angebot andere Videos mit zuschaltbarer Audiodeskription vorhanden sind, 
 dort prüfen, ob ebenfalls Mängel bei der Synchronität bestehen. 
 Ist die zugeschaltete Audiodeskription bei anderen Videos synchron, 
