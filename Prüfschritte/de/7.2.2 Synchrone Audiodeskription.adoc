@@ -31,7 +31,7 @@ nicht am Player.
 
 === 2. Prüfung
 
-. Das Video mit zugeschalteter Audiodeskription in dem auf der Webseite eingebundenen Player abspielen.
+. Das Video mit zugeschalteter Audiodeskription in dem im Prüfgegenstand eingebundenen Player abspielen.
 . Prüfen, ob die Audiodeskription synchron zu Bild und Ton wiedergegeben wird.
 
 Falls die Audiodeskription nicht synchron läuft: 
