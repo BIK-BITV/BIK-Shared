@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Sind Videos mit synchroner Bild- und Tonspur 
+Sind im Prüfgegenstand (Webangebot oder App) Videos mit synchroner Bild- und Tonspur 
 und zusätzlicher Audiodeskription vorhanden, 
 soll der Videoplayer in der Lage sein, 
 die zusätzliche Audiodeskription synchron zu Bild und Ton wiederzugeben. 
@@ -22,10 +22,10 @@ Die synchrone Ausgabe ist für die Gesamtverständlichkeit wichtig.
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn auf der Webseite Videos mit synchroner Bild- und Tonspur sowie einer zusätzlich eingebundenen Tonspur für Audiodeskription vorhanden sind. 
+wenn im Prüfgegenstand Videos mit synchroner Bild- und Tonspur sowie einer zusätzlichen Tonspur mit Audiodeskription vorhanden sind. 
 Eine Alternative wäre die Verwendung des `track`-Elements mit `kind="description"`, 
 eine im video-Element eingebundene Textdatei, aus der ggf. eine Audio-Ausgabe synthetisiert wird. 
-Wenn also ein Player bei der Auswahl einer angebotenen 'Version mit Audiodeskription' eine andere Videodatei mit erweitertem Ton lädt, 
+Wenn ein Player bei der Auswahl einer angebotenen 'Version mit Audiodeskription' eine andere Videodatei mit Audiodeskription lädt, 
 ist der Prüfschritt nicht anwendbar, denn eine festgestellte mangelnde Synchronität läge dann in jedem Fall an der eingebundenen Video-Datei, 
 nicht am Player. 
 
