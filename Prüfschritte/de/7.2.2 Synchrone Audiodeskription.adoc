@@ -21,8 +21,8 @@ Die synchrone Ausgabe ist für die Gesamtverständlichkeit wichtig. Der eingeset
 
 Der Prüfschritt ist anwendbar, 
 wenn im Prüfgegenstand Videos mit synchroner Bild- und Tonspur sowie einer zusätzlichen Tonspur mit Audiodeskription vorhanden sind. 
-Eine Alternative zu einer zusätzlichen Tonspur wäre die Verwendung des `track`-Elements mit `kind="description"`, 
-eine im `video`-Element eingebundene Textdatei, aus der ggf. eine Audio-Ausgabe synthetisiert wird. 
+Eine Alternative zu einer zusätzlichen Tonspur wäre die Verwendung des `track`-Elements mit ``kind="description"``, 
+eine im ``video``-Element eingebundene Textdatei, aus der ggf. eine Audio-Ausgabe synthetisiert wird. 
 Wenn ein Player bei der Auswahl einer angebotenen 'Version mit Audiodeskription' eine andere Videodatei mit Audiodeskription lädt, 
 ist der Prüfschritt nicht anwendbar, denn eine festgestellte mangelnde Synchronität läge dann in jedem Fall an der eingebundenen Video-Datei, 
 nicht am Player. 
