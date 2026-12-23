@@ -27,7 +27,8 @@ Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player �
 
 === 2. Prüfung
 
-. Das Video mit dem auf der Website eingebundenen Player abspielen. Wenn audiovisuelle Barrierefreiheitsfunktionen vorhanden sind, prüfen, ob sie auf der gleichen Interaktionsebene befinden wie die Lautstärkeregelung. Das bedeutet konkret:
+Das Video mit dem auf der Website eingebundenen Player abspielen. Wenn audiovisuelle Barrierefreiheitsfunktionen vorhanden sind, prüfen, ob sie auf der gleichen Interaktionsebene befinden wie die Lautstärkeregelung. Das bedeutet konkret:
+
 . Wenn die Lautstärke sich direkt regeln lässt, also ohne erst den Regler durch Aktivierung eines Lautsprecher-Icons aufzurufen, müssen die Elemente zur Aktivierung von Barrierefreiheitsfunktionen ebenfalls auf dieser Ebene positioniert und direkt aktivierbar sein.
 . Wenn die Lautstärkeregelung zweistufig umgesetzt ist, ist auch eine zweistufige Aktivierung der Barrierefreiheitsfunktionen akzeptabel. Zweistufige Lautstärkeregelung bedeutet, dass der Schieberegler zum Einstellen der Lautstärke erst nach Aktivierung des Lautsprecher-Icons erscheint und in der Folge der Regler selbst in einem zweiten Schritt bedient wird. Dem würde entsprechen, dass Elemente zur Aktivierung von Untertiteln, Audiodeskription und gesprochenen Untertiteln nicht zwingend bereits im Ausgangszustand im Player sichtbar sind, sondern über ein Icon (meist ein Zahnrad für "Einstellungen") in einem Auswahlmenü angeboten werden.
 
