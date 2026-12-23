@@ -4,24 +4,16 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn ein Videoplayer Video-Inhalte mit zugehörigen Audioinhalten abspielt, 
-befinden sich die Bedienelemente zur Aktivierung der Untertitelung 
-und Audiodeskription auf der gleichen Interaktionsebene 
-wie die Bedienelemente zur Wiedergabekontrolle 
-(z. B. Abspielen, Pause, Lautstärke etc.).
+Im Videoplayer soll die Aktivierung oder Deaktivierung von Barrierefreiheitsfunktionen wie Untertitelung, Audiodeskription, oder gesprochene Untertitel durch eine einfache Nutzeraktion auf der gleichen Interaktionsebene wie die Kontrolle der Lautstärke möglich sein.
 
 == Warum wird das geprüft?
 
 Videoplayer bieten den Menschen eine Vielzahl von Interaktionsmöglichkeiten. 
 Am wichtigsten sind dabei die Bedienelemente zur Wiedergabekontrolle. 
-Sie sind daher prominent 
-auf der obersten Interaktionsebene des Players positioniert. 
-Bedienelemente für das Ein- und Ausblenden der Untertitel 
-bzw. das Starten und Beenden der Audiodeskription 
-sind für Menschen, die diese Funktion benötigen, 
-ebenfalls wichtige Steuerelemente. 
-Sie sollen leicht gefunden werden 
-und müssen daher ebenfalls auf der obersten Interaktionsebene positioniert sein.
+Sie sind daher prominent auf der obersten Interaktionsebene des Players positioniert. 
+Bedienelemente für das Ein- und Ausblenden der Untertitel, das Starten und Beenden der Audiodeskription oder des Aktivieren eine Sprachausgabe für verfügbare Untertitel
+sind für Menschen, die diese Funktion benötigen, ebenfalls wichtige Steuerelemente. 
+Sie sollen leicht gefunden werden und mit geringem Aufwand (über einfache Nutzeraktion) aktivierbar oder deaktivierbar sein.
 
 == Wie wird geprüft?
 
@@ -30,16 +22,13 @@ und müssen daher ebenfalls auf der obersten Interaktionsebene positioniert sein
 Der Prüfschritt ist anwendbar, 
 wenn auf der Webseite ein Videoplayer mit Entwickler-definierten Bedienelementen eingebunden ist, 
 der Video-Inhalte mit zugehörigen Audioinhalten abspielt 
-und wenn Untertitel und / oder Audiodeskription angeboten werden.
-Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player über das `video`Element die Bedienelemente vom Browser bereitgestellt werden und somit vom Entwickler nicht zu beeinflussen sind.
+und wenn zuschaltbare Untertitel, Audiodeskription oder gesprochene Untertitel angeboten werden.
+Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player über das ``video``-Element die Standard-Bedienelemente vom Browser bereitgestellt werden und somit vom Entwickler nicht zu beeinflussen sind.
 
 === 2. Prüfung
 
 . Das Video mit dem auf der Website eingebundenen Player abspielen.
-. Prüfen, ob Bedienelemente zur Anzeige von Untertiteln 
-und / oder Audiodeskription auf gleicher Ebene 
-wie die Bedienelemente zur Wiedergabekontrolle 
-(z. B. Abspielen, Pause, Lautstärke etc.) angeboten werden.
+. Prüfen, ob Bedienelemente zur Anzeige von Untertiteln, und, wenn vorhanden, Audiodeskription oder gesprochenen Untertiteln auf der gleichen Interaktionsebene zu erreichen sind wie die Lautstärke-Steuerung des Videos. Wenn also im Player die Lautstärke-Steuerung zweistufig umgesetzt ist, ist eine zweistufige Aktivierung der Barrierefreiheitsfunktionen akzeptabel. Zweistufige Lautstärkeregelung bedeutet, dass der Schieberegler zu Lautstärke-Steuerung erst nach Aktivierung des Lautsprecher-Icons erscheint und in der Folge der Regler selbst in einem zweiten Schritt bedient wird.
 
 === 3. Hinweise
 
