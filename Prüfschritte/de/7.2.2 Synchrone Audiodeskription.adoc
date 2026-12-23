@@ -7,7 +7,7 @@ include::include/attributes.adoc[]
 Sind im Prüfgegenstand (Webangebot oder App) Videos mit synchroner Bild- und Tonspur 
 und zusätzlicher Audiodeskription vorhanden, 
 soll der Videoplayer in der Lage sein, 
-die zusätzliche Audiodeskription synchron zu Bild und Ton wiederzugeben. Es geht also nicht um Mängel der Synchronität, die beim Editieren in der Videodatei selbst entstanden sind, sondern um die grundsätzliche Fähigkeit des Video-Players, eine alternative oder zusätzliche Tonspur mit Audiodesription, wenn vorhanden, synchron abzuspielen.
+die zusätzliche Audiodeskription synchron zu Bild und Ton wiederzugeben. Es geht also nicht um Mängel der Synchronität, die beim Editieren in der Videodatei selbst entstanden sind, sondern um die grundsätzliche Fähigkeit des Video-Players, eine alternative oder zusätzliche Tonspur mit Audiodeskription, wenn vorhanden, synchron abzuspielen.
 
 == Warum wird das geprüft?
 Bildbeschreibungen sollten möglichst handlungssynchron umgesetzt werden 
