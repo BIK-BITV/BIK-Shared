@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Im Videoplayer soll die Aktivierung oder Deaktivierung von Barrierefreiheitsfunktionen wie Untertitelung, Audiodeskription, oder gesprochene Untertitel durch eine einfache Nutzeraktion auf der gleichen Interaktionsebene wie die Kontrolle der Lautstärke über eine einfache Nutzeraktion möglich sein.
+Im Videoplayer soll die Aktivierung oder Deaktivierung von Barrierefreiheitsfunktionen wie Untertitelung, Audiodeskription, oder gesprochene Untertitel durch eine einfache Nutzeraktion auf der gleichen Interaktionsebene wie die Kontrolle der Lautstärke möglich sein.
 
 == Warum wird das geprüft?
 
