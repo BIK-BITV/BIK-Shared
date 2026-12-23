@@ -12,7 +12,7 @@ Videoplayer bieten den Menschen eine Vielzahl von Interaktionsmöglichkeiten.
 Am wichtigsten sind dabei die Bedienelemente zur Wiedergabekontrolle. 
 Sie sind daher prominent auf der obersten Interaktionsebene des Players positioniert. 
 Audiovisuelle Barrierefreiheitsfunktionen wie Untertitel, Audiodeskription oder gesprochene Untertitel
-sind für Menschen, die diese Funktion benötigen, ebenfalls wichtig. 
+sind für Menschen, die diese Funktionen benötigen, ebenfalls wichtig. 
 Bedienelemente dafür sollen leicht gefunden werden und möglichst direkt durch eine einfache Nutzeraktion aktivierbar oder deaktivierbar sein.
 
 == Wie wird geprüft?
