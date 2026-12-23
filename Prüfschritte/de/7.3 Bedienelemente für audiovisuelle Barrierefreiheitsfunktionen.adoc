@@ -31,7 +31,7 @@ Der Prüfschritt ist nicht anwendbar, wenn bei Verwendung nativer Video-Player �
 . Wenn audiovisuelle Barrierefreiheitsfunktionen vorhanden sind, prüfen, ob sie auf der gleichen Interaktionsebene befinden wie die Lautstärkeregelung. Das bedeutet konkret:
 
 ** Wenn die Lautstärke sich direkt regeln lässt, also ohne erst den Regler durch Aktivierung eines Lautsprecher-Icons aufzurufen, müssen Elemente zur Aktivierung von Barrierefreiheitsfunktionen ebenfalls auf dieser Ebene positioniert und direkt aktivierbar sein.
-** Wenn die Lautstärkeregelung zweistufig umgesetzt ist, ist auch eine zweistufige Aktivierung der Barrierefreiheitsfunktionen akzeptabel. Zweistufige Lautstärkeregelung bedeutet, dass der Schieberegler zum Einstellen der Lautstärke erst nach Aktivierung des Lautsprecher-Icons erscheint und in der Folge der Regler selbst in einem zweiten Schritt bedient wird. Dem entspricht, dass verfügbare barrierefreiheitsfunktionen nach Aktivierung eines Icond (meist ein Zahnrad für "Einstellungen") in einem Auswahlmenü angeboten werden.
+** Wenn die Lautstärkeregelung zweistufig umgesetzt ist, ist auch eine zweistufige Aktivierung der Barrierefreiheitsfunktionen akzeptabel. Zweistufige Lautstärkeregelung bedeutet, dass der Schieberegler zum Einstellen der Lautstärke erst nach Aktivierung des Lautsprecher-Icons erscheint und in der Folge der Regler selbst in einem zweiten Schritt bedient wird. Dem entspricht, dass verfügbare barrierefreiheitsfunktionen nach Aktivierung eines Icons (meist ein Zahnrad für "Einstellungen") in einem Auswahlmenü angeboten werden.
 
 === 3. Hinweise
 
